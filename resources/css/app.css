@@ -13,27 +13,27 @@
     Inter, ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji',
     'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
 
-  --color-stone-50: #ffffff;
-  --color-stone-100: #ffffff;
-  --color-stone-200: #fcfcfc;
-  --color-stone-300: #fcfcfc;
-  --color-stone-400: #fafafa;
-  --color-stone-500: #fafafa;
-  --color-stone-600: #c7c7c7;
-  --color-stone-700: #969696;
-  --color-stone-800: #636363;
-  --color-stone-900: #333333;
+  --color-idea-zaituni-50: #f7f8f7;
+  --color-idea-zaituni-100: #eef1ee;
+  --color-idea-zaituni-200: #d6dad6;
+  --color-idea-zaituni-300: #b4bab4;
+  --color-idea-zaituni-400: #8f968f;
+  --color-idea-zaituni-500: #6f786f;
+  --color-idea-zaituni-600: #4D644D;
+  --color-idea-zaituni-700: #384b38;
+  --color-idea-zaituni-800: #2c3b2c;
+  --color-idea-zaituni-900: #242f24;
 
-  --color-red-50: #fdeded;
-  --color-red-100: #fbdadc;
-  --color-red-200: #f7b6b9;
-  --color-red-300: #f3969a;
-  --color-red-400: #ef7177;
-  --color-red-500: #eb4d55;
-  --color-red-600: #e11923;
-  --color-red-700: #aa131b;
-  --color-red-800: #6e0c11;
-  --color-red-900: #370609;
+  --color-idea-beige-50: #fcfaf7;
+  --color-idea-beige-100: #f8f4ed;
+  --color-idea-beige-200: #eee5d3;
+  --color-idea-beige-300: #e2d3b4;
+  --color-idea-beige-400: #d0bc8f;
+  --color-idea-beige-500: #B49A67;
+  --color-idea-beige-600: #a38a5e;
+  --color-idea-beige-700: #8a744f;
+  --color-idea-beige-800: #746243;
+  --color-idea-beige-900: #615137;
 
   --color-orange-50: #fff5eb;
   --color-orange-100: #ffeedb;
